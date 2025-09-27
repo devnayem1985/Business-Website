@@ -1,0 +1,662 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProServe Solutions - Professional Business Services</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#3B82F6',secondary:'#10B981'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-['Pacifico'] text-primary">logo</h1>
+                </div>
+                
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="#services" class="text-gray-700 hover:text-primary transition-colors">Services</a>
+                    <a href="#about" class="text-gray-700 hover:text-primary transition-colors">About</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                    <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-blue-600 transition-colors whitespace-nowrap">
+                        Book Now
+                    </button>
+                </nav>
+
+                <button class="md:hidden w-8 h-8 flex items-center justify-center" id="mobileMenuBtn">
+                    <i class="ri-menu-line text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="md:hidden bg-white border-t hidden" id="mobileMenu">
+            <div class="px-4 py-4 space-y-4">
+                <a href="#home" class="block text-gray-700 hover:text-primary">Home</a>
+                <a href="#services" class="block text-gray-700 hover:text-primary">Services</a>
+                <a href="#about" class="block text-gray-700 hover:text-primary">About</a>
+                <a href="#contact" class="block text-gray-700 hover:text-primary">Contact</a>
+                <button class="w-full bg-primary text-white px-6 py-2 !rounded-button hover:bg-blue-600 transition-colors whitespace-nowrap">
+                    Book Now
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=modern%20professional%20office%20environment%20with%20clean%20minimalist%20design%2C%20bright%20natural%20lighting%2C%20glass%20windows%2C%20contemporary%20workspace%2C%20business%20people%20in%20background%2C%20corporate%20atmosphere%2C%20high-end%20interior%20design%2C%20professional%20setting%20with%20neutral%20colors%20and%20sophisticated%20ambiance&width=1920&height=1080&seq=hero001&orientation=landscape')">
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center text-white">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                    Transform Your Business with Professional Solutions
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
+                    We deliver exceptional business services that drive growth, enhance efficiency, and exceed expectations. Your success is our mission.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-primary text-white px-8 py-4 text-lg !rounded-button hover:bg-blue-600 transition-colors whitespace-nowrap">
+                        Book Consultation
+                    </button>
+                    <button class="bg-transparent border-2 border-white text-white px-8 py-4 text-lg !rounded-button hover:bg-white hover:text-gray-900 transition-colors whitespace-nowrap">
+                        Learn More
+                    </button>
+                </div>
+                <div class="mt-12 flex items-center justify-center space-x-8">
+                    <div class="flex items-center">
+                        <div class="flex text-yellow-400">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <span class="ml-2 text-sm">4.9/5 Rating</span>
+                    </div>
+                    <div class="text-sm">
+                        <span class="font-semibold">500+</span> Happy Clients
+                    </div>
+                    <div class="text-sm">
+                        <span class="font-semibold">10+</span> Years Experience
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Our Professional Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Comprehensive business solutions tailored to meet your unique needs and drive sustainable growth
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="ri-briefcase-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Business Consulting</h3>
+                    <p class="text-gray-600 mb-6">Strategic guidance and expert advice to optimize your business operations and achieve sustainable growth.</p>
+                    <a href="#" class="text-primary font-medium hover:underline">Learn More →</a>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-secondary bg-opacity-10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="ri-line-chart-line text-2xl text-secondary"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Financial Planning</h3>
+                    <p class="text-gray-600 mb-6">Comprehensive financial analysis and planning services to secure your business's financial future.</p>
+                    <a href="#" class="text-primary font-medium hover:underline">Learn More →</a>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="ri-team-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">HR Solutions</h3>
+                    <p class="text-gray-600 mb-6">Complete human resources management including recruitment, training, and employee development programs.</p>
+                    <a href="#" class="text-primary font-medium hover:underline">Learn More →</a>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-secondary bg-opacity-10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="ri-computer-line text-2xl text-secondary"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Digital Transformation</h3>
+                    <p class="text-gray-600 mb-6">Modernize your business processes with cutting-edge technology solutions and digital strategies.</p>
+                    <a href="#" class="text-primary font-medium hover:underline">Learn More →</a>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="ri-shield-check-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Risk Management</h3>
+                    <p class="text-gray-600 mb-6">Identify, assess, and mitigate business risks to protect your company's assets and reputation.</p>
+                    <a href="#" class="text-primary font-medium hover:underline">Learn More →</a>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-secondary bg-opacity-10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="ri-rocket-line text-2xl text-secondary"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Growth Strategy</h3>
+                    <p class="text-gray-600 mb-6">Develop and implement strategic plans to accelerate business growth and market expansion.</p>
+                    <a href="#" class="text-primary font-medium hover:underline">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">About ProServe Solutions</h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        With over a decade of experience in the industry, we have established ourselves as a trusted partner for businesses seeking professional solutions and strategic guidance.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Our team of certified professionals brings expertise across multiple domains, ensuring comprehensive support for your business needs. We pride ourselves on delivering measurable results and building long-term partnerships with our clients.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary mb-2">500+</div>
+                            <div class="text-gray-600">Successful Projects</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary mb-2">10+</div>
+                            <div class="text-gray-600">Years Experience</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary mb-2">98%</div>
+                            <div class="text-gray-600">Client Satisfaction</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary mb-2">24/7</div>
+                            <div class="text-gray-600">Support Available</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center bg-gray-50 px-4 py-2 rounded-full">
+                            <i class="ri-award-line text-primary mr-2"></i>
+                            <span class="text-sm">ISO 9001 Certified</span>
+                        </div>
+                        <div class="flex items-center bg-gray-50 px-4 py-2 rounded-full">
+                            <i class="ri-shield-check-line text-primary mr-2"></i>
+                            <span class="text-sm">Fully Insured</span>
+                        </div>
+                        <div class="flex items-center bg-gray-50 px-4 py-2 rounded-full">
+                            <i class="ri-user-star-line text-primary mr-2"></i>
+                            <span class="text-sm">Expert Team</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <img src="https://readdy.ai/api/search-image?query=professional%20business%20team%20meeting%20in%20modern%20conference%20room%2C%20diverse%20group%20of%20business%20professionals%20collaborating%2C%20contemporary%20office%20setting%2C%20natural%20lighting%2C%20corporate%20environment%2C%20teamwork%20and%20collaboration%2C%20business%20consulting%20atmosphere%2C%20professional%20attire%2C%20modern%20workspace%20design&width=600&height=700&seq=about001&orientation=portrait" 
+                         alt="Professional team meeting" 
+                         class="rounded-2xl shadow-2xl object-cover w-full h-96 lg:h-full">
+                    <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg">
+                        <div class="text-2xl font-bold text-primary mb-1">4.9/5</div>
+                        <div class="text-sm text-gray-600">Client Rating</div>
+                        <div class="flex text-yellow-400 mt-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking System -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">Book Your Consultation</h2>
+                <p class="text-xl text-gray-600">
+                    Schedule a free consultation with our experts to discuss your business needs
+                </p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-xl p-8">
+                <form class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary text-sm" placeholder="Enter your first name">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary text-sm" placeholder="Enter your last name">
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary text-sm" placeholder="Enter your email">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Phone</label>
+                            <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary text-sm" placeholder="Enter your phone number">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Service Needed</label>
+                        <div class="relative">
+                            <button type="button" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary text-left text-sm bg-white flex items-center justify-between" id="serviceSelect">
+                                <span class="text-gray-500" id="serviceSelectText">Select a service</span>
+                                <i class="ri-arrow-down-s-line"></i>
+                            </button>
+                            <div class="absolute top-full left-0 right-0 bg-white border border-gray-300 rounded-lg mt-1 shadow-lg hidden z-10" id="serviceDropdown">
+                                <div class="py-2">
+                                    <div class="px-4 py-2 hover:bg-gray-50 cursor-pointer" data-value="consulting">Business Consulting</div>
+                                    <div class="px-4 py-2 hover:bg-gray-50 cursor-pointer" data-value="financial">Financial Planning</div>
+                                    <div class="px-4 py-2 hover:bg-gray-50 cursor-pointer" data-value="hr">HR Solutions</div>
+                                    <div class="px-4 py-2 hover:bg-gray-50 cursor-pointer" data-value="digital">Digital Transformation</div>
+                                    <div class="px-4 py-2 hover:bg-gray-50 cursor-pointer" data-value="risk">Risk Management</div>
+                                    <div class="px-4 py-2 hover:bg-gray-50 cursor-pointer" data-value="growth">Growth Strategy</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Preferred Date</label>
+                            <input type="date" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Preferred Time</label>
+                            <div class="relative">
+                                <button type="button" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary text-left text-sm bg-white flex items-center justify-between" id="timeSelect">
+                                    <span class="text-gray-500" id="timeSelectText">Select time</span>
+                                    <i class="ri-arrow-down-s-line"></i>
+                                </button>
+                                <div class="absolute top-full left-0 right-0 bg-white border border-gray-300 rounded-lg mt-1 shadow-lg hidden z-10" id="timeDropdown">
+                                    <div class="py-2">
+                                        <div class="px-4 py-2 hover:bg-gray-50 cursor-pointer" data-value="09:00">09:00 AM</div>
+                                        <div class="px-4 py-2 hover:bg-gray-50 cursor-pointer" data-value="10:00">10:00 AM</div>
+                                        <div class="px-4 py-2 hover:bg-gray-50 cursor-pointer" data-value="11:00">11:00 AM</div>
+                                        <div class="px-4 py-2 hover:bg-gray-50 cursor-pointer" data-value="14:00">02:00 PM</div>
+                                        <div class="px-4 py-2 hover:bg-gray-50 cursor-pointer" data-value="15:00">03:00 PM</div>
+                                        <div class="px-4 py-2 hover:bg-gray-50 cursor-pointer" data-value="16:00">04:00 PM</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Message (Optional)</label>
+                        <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary text-sm" placeholder="Tell us about your business needs..."></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-primary text-white py-4 px-6 !rounded-button hover:bg-blue-600 transition-colors text-lg font-medium whitespace-nowrap">
+                        Schedule Consultation
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">What Our Clients Say</h2>
+                <p class="text-xl text-gray-600">
+                    Hear from businesses that have transformed their operations with our professional services
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6">
+                        "ProServe Solutions transformed our business operations completely. Their strategic guidance helped us increase revenue by 40% within the first year. Exceptional service and expertise."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://readdy.ai/api/search-image?query=professional%20business%20woman%20CEO%20executive%20portrait%2C%20confident%20smile%2C%20business%20attire%2C%20corporate%20headshot%2C%20modern%20office%20background%2C%20professional%20lighting%2C%20business%20leader%2C%20contemporary%20style&width=60&height=60&seq=testimonial001&orientation=squarish" 
+                             alt="Sarah Johnson" class="w-12 h-12 rounded-full object-cover mr-4">
+                        <div>
+                            <div class="font-semibold">Sarah Johnson</div>
+                            <div class="text-sm text-gray-600">CEO, TechStart Inc.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6">
+                        "The financial planning services were exactly what we needed. Their team provided clear insights and actionable strategies that secured our company's financial future."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://readdy.ai/api/search-image?query=professional%20business%20man%20director%20portrait%2C%20confident%20expression%2C%20business%20suit%2C%20corporate%20headshot%2C%20office%20environment%2C%20professional%20photography%2C%20business%20executive%2C%20modern%20style&width=60&height=60&seq=testimonial002&orientation=squarish" 
+                             alt="Michael Chen" class="w-12 h-12 rounded-full object-cover mr-4">
+                        <div>
+                            <div class="font-semibold">Michael Chen</div>
+                            <div class="text-sm text-gray-600">Director, Global Ventures</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6">
+                        "Outstanding HR solutions that streamlined our recruitment process. We've seen a 60% improvement in employee retention since implementing their recommendations."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://readdy.ai/api/search-image?query=professional%20business%20woman%20manager%20portrait%2C%20friendly%20smile%2C%20business%20attire%2C%20corporate%20headshot%2C%20office%20setting%2C%20professional%20lighting%2C%20business%20professional%2C%20contemporary%20style&width=60&height=60&seq=testimonial003&orientation=squarish" 
+                             alt="Emily Rodriguez" class="w-12 h-12 rounded-full object-cover mr-4">
+                        <div>
+                            <div class="font-semibold">Emily Rodriguez</div>
+                            <div class="text-sm text-gray-600">HR Manager, InnovateCorp</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Get In Touch</h2>
+                <p class="text-xl text-gray-600">
+                    Ready to transform your business? Contact us today for a free consultation
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div>
+                    <div class="space-y-8">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-primary bg-opacity-10 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="ri-map-pin-line text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold mb-2">Office Address</h3>
+                                <p class="text-gray-600">123 Business District, Suite 500<br>New York, NY 10001, United States</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-primary bg-opacity-10 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="ri-phone-line text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold mb-2">Phone Number</h3>
+                                <p class="text-gray-600">+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-primary bg-opacity-10 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="ri-mail-line text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold mb-2">Email Address</h3>
+                                <p class="text-gray-600">info@proservesolutions.com<br>support@proservesolutions.com</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-primary bg-opacity-10 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="ri-time-line text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold mb-2">Business Hours</h3>
+                                <p class="text-gray-600">Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary text-sm" placeholder="Your name">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                                <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary text-sm" placeholder="Your email">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary text-sm" placeholder="Message subject">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary text-sm" placeholder="Your message"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary text-white py-3 px-6 !rounded-button hover:bg-blue-600 transition-colors font-medium whitespace-nowrap">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Map -->
+            <div class="mt-16 h-96 bg-cover bg-center rounded-2xl overflow-hidden" style="background-image: url('https://public.readdy.ai/gen_page/map_placeholder_1280x720.png')">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <h3 class="text-2xl font-['Pacifico'] text-primary mb-4">logo</h3>
+                    <p class="text-gray-300 mb-6">
+                        Professional business solutions that drive growth and success. Your trusted partner for comprehensive business services.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-instagram-fill"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-white transition-colors">Business Consulting</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Financial Planning</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">HR Solutions</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Digital Transformation</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Risk Management</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Growth Strategy</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Our Team</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">News & Updates</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Case Studies</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Newsletter</h4>
+                    <p class="text-gray-300 mb-4">Subscribe to get the latest business insights and updates.</p>
+                    <div class="flex gap-2">
+                        <input type="email" placeholder="Your email" class="flex-1 px-4 py-2 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary text-sm">
+                        <button class="bg-primary text-white px-4 py-2 !rounded-button hover:bg-blue-600 transition-colors whitespace-nowrap">
+                            <i class="ri-send-plane-line"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <div class="text-gray-300 mb-4 md:mb-0">
+                        © 2024 ProServe Solutions. All rights reserved.
+                    </div>
+                    <div class="flex items-center space-x-6 text-gray-300">
+                        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                        <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                        <a href="#" class="hover:text-white transition-colors">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script id="mobile-menu-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+
+            mobileMenuBtn.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+
+    <script id="dropdown-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            const serviceSelect = document.getElementById('serviceSelect');
+            const serviceDropdown = document.getElementById('serviceDropdown');
+            const serviceSelectText = document.getElementById('serviceSelectText');
+            const timeSelect = document.getElementById('timeSelect');
+            const timeDropdown = document.getElementById('timeDropdown');
+            const timeSelectText = document.getElementById('timeSelectText');
+
+            serviceSelect.addEventListener('click', function() {
+                serviceDropdown.classList.toggle('hidden');
+                timeDropdown.classList.add('hidden');
+            });
+
+            timeSelect.addEventListener('click', function() {
+                timeDropdown.classList.toggle('hidden');
+                serviceDropdown.classList.add('hidden');
+            });
+
+            serviceDropdown.addEventListener('click', function(e) {
+                if (e.target.hasAttribute('data-value')) {
+                    serviceSelectText.textContent = e.target.textContent;
+                    serviceSelectText.classList.remove('text-gray-500');
+                    serviceDropdown.classList.add('hidden');
+                }
+            });
+
+            timeDropdown.addEventListener('click', function(e) {
+                if (e.target.hasAttribute('data-value')) {
+                    timeSelectText.textContent = e.target.textContent;
+                    timeSelectText.classList.remove('text-gray-500');
+                    timeDropdown.classList.add('hidden');
+                }
+            });
+
+            document.addEventListener('click', function(e) {
+                if (!serviceSelect.contains(e.target) && !serviceDropdown.contains(e.target)) {
+                    serviceDropdown.classList.add('hidden');
+                }
+                if (!timeSelect.contains(e.target) && !timeDropdown.contains(e.target)) {
+                    timeDropdown.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+
+    <script id="smooth-scroll-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a[href^="#"]');
+            
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        const offsetTop = targetElement.offsetTop - 80;
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'l-JICYQBihPvDx_AG_wIuA';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>
